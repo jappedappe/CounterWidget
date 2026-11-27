@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -15,8 +18,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
-
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
@@ -27,9 +28,17 @@ jobs:
           cd "$DIR"
           gradle assembleRelease --no-daemon
           mkdir -p "$GITHUB_WORKSPACE/out"
-          cp app/build/outputs/apk/release/*.apk "$GITHUB_WORKSPACE/out/"
+          cp app/build/outputs/apk/release/*.apk "$GITHUB_WORKSPACE/out/app-release.apk"
 
       - uses: actions/upload-artifact@v4
         with:
           name: CounterWidget-apk
-          path: out/*.apk
+          path: out/app-release.apk
+
+      - name: Publish to release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest-build
+          name: Counter Widget (latest)
+          files: out/app-release.apk
+          make_latest: true
