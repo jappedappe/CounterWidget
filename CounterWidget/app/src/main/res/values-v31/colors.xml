@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: follow the phone's wallpaper colours (Material You / One UI palette). -->
+<resources>
+    <color name="widget_surface">@android:color/system_neutral1_50</color>
+    <color name="widget_label">@android:color/system_accent2_700</color>
+    <color name="widget_number">@android:color/system_neutral1_900</color>
+    <color name="widget_button">@android:color/system_accent1_600</color>
+    <color name="widget_on_button">@android:color/system_accent1_0</color>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Counter Widget</string>
+    <string name="widget_label">Counter</string>
+    <string name="widget_description">A named counter from 0 to 1000 with + and − buttons</string>
+    <string name="default_name">Counter</string>
+    <string name="new_title">Name your counter</string>
+    <string name="edit_title">Edit counter</string>
+    <string name="name_hint">Name, e.g. Glasses of water</string>
+    <string name="value_hint">Value (0–1000)</string>
+    <string name="reset">Reset to 0</string>
+    <string name="save">Save</string>
+    <string name="ok">Got it</string>
+    <string name="plus">Add one</string>
+    <string name="minus">Remove one</string>
+    <string name="how_to">This app lives on your home screen.\n\n1. Long-press an empty spot on the home screen.\n2. Tap Widgets and search for "Counter".\n3. Drag it onto the screen and give it a name.\n\nTap + or − on the widget to count (0 to 1000). Tap the name to rename it or reset. You can add as many counters as you like.</string>
+</resources>
